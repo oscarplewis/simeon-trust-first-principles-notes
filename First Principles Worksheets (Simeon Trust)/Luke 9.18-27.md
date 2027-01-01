@@ -1,4 +1,4 @@
-# Worksheet
+# Luke 9:18-27
 
 %%
 *INSTRUCTIONS: In your small group, you will have 5 minutes to present on each of your passages. For each of your assigned passages, please respond to the questions below and provide 10 copies of this one-page handout (front and back, typed) that will assist your group in offering productive feedback. If you do not understand any of these questions, please visit simeontrust.org/prepare/ to find additional advice.*
