@@ -1,13 +1,13 @@
 ## Table of Contents
 
-[1 - Staying on the Line](1%20-%20Staying%20on%20the%20Line.md)
-[2 - Pathway for Preparation](2%20-%20Pathway%20for%20Preparation.md)
-[3 - Structure](3%20-%20Structure.md)
-[4 - Context](4%20-%20Context.md)
-[5 - Melodic Line](5%20-%20Melodic%20Line.md)
-[6 - Text and Framework](6%20-%20Text%20and%20Framework.md)
-[7 - Connecting to the Gospel](7%20-%20Connecting%20to%20the%20Gospel.md)
-[8 - Application](8%20-%20Application.md)
+- [1 - Staying on the Line](1%20-%20Staying%20on%20the%20Line.md)
+- [2 - Pathway for Preparation](2%20-%20Pathway%20for%20Preparation.md)
+- [3 - Structure](3%20-%20Structure.md)
+- [4 - Context](4%20-%20Context.md)
+- [5 - Melodic Line](5%20-%20Melodic%20Line.md)
+- [6 - Text and Framework](6%20-%20Text%20and%20Framework.md)
+- [7 - Connecting to the Gospel](7%20-%20Connecting%20to%20the%20Gospel.md)
+- [8 - Application](8%20-%20Application.md)
 
 ## First Principles
 
