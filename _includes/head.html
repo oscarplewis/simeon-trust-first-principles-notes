@@ -147,6 +147,13 @@
           if (!menu.contains(e.target)) menu.removeAttribute("open");
         });
       });
+
+      // Convert embedded .md to .html links
+      document.querySelectorAll('a[href]').forEach((a) => {
+        const href = a.getAttribute("href");
+        if (!href || /^https?:\/\//i.test(href)) return;
+        a.setAttribute("href", href.replace(/\.md(#.*)?$/i, ".html$1"));
+      });
     });
   </script>
 </head>
