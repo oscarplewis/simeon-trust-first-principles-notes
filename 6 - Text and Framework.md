@@ -1,5 +1,5 @@
-[Table of Contents](First%20Principles%20%28Simeon%20Trust%29.md)
-[Previous](5%20-%20Melodic%20Line.md) [Next](7%20-%20Connecting%20to%20the%20Gospel.md)
+[Table of Contents](First%20Principles%20%28Simeon%20Trust%29.html)
+[Previous](5%20-%20Melodic%20Line.html) [Next](7%20-%20Connecting%20to%20the%20Gospel.html)
 
 There is a really crucial pressure that leads us as Bible teachers into mishandling the word. It is the pressure of time, of life, of all things that make us want to go from "text" to "today" as fast as possible. I don't have time for structural organization or understanding context clues. Hence, we go into a text asking "What am I going to say about this text in my message?" This is a *very* dangerous question to ask, and we cannot allow ourselves to ask it right off the bat, because at that point we're only as good as our intuition or as bad as our intention.
 
@@ -96,7 +96,7 @@ But if we look at the immediate literary context ([2 Cor 6:11-13](https://www.bi
 
 *Who are the unbelievers here?* It's the super-apostles and all congregants who went with them. When you look at these OT citations, they all have in common a time in the history of Israel where God's people was ruled by ungodly men.
 
-[Previous](5%20-%20Melodic%20Line.md) [Next](7%20-%20Connecting%20to%20the%20Gospel.md)
+[Previous](5%20-%20Melodic%20Line.html) [Next](7%20-%20Connecting%20to%20the%20Gospel.html)
 
 # Related
 

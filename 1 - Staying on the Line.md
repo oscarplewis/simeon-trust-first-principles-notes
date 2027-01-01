@@ -1,5 +1,5 @@
-[Table of Contents](First%20Principles%20%28Simeon%20Trust%29.md)
-[Next](2%20-%20Pathway%20for%20Preparation.md)
+[Table of Contents](First%20Principles%20%28Simeon%20Trust%29.html)
+[Next](2%20-%20Pathway%20for%20Preparation.html)
 # Staying on the Line
 
 > [!summary] Staying on the Line
@@ -138,9 +138,9 @@ But what a privilege! That God is determined to put his word back into our hands
 "Rightly handling" is literally "cut it straight". We are to cut straight the word of God, which is the word of truth. This is the conviction that must govern all preparation, all ministry. Stay on the line. If you don't, who will?
 
 ---
-[Next](2%20-%20Pathway%20for%20Preparation.md)
+[Next](2%20-%20Pathway%20for%20Preparation.html)
 
 # Related
 
 
-[Luke 9.18-27](First%20Principles%20Worksheets%20%28Simeon%20Trust%29/Luke%209.18-27.md)
+[Luke 9.18-27](First%20Principles%20Worksheets%20%28Simeon%20Trust%29/Luke%209.18-27.html)

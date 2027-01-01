@@ -1,5 +1,5 @@
-[Table of Contents](First%20Principles%20%28Simeon%20Trust%29.md)
-[Previous](3%20-%20Structure.md) [Next](5%20-%20Melodic%20Line.md)
+[Table of Contents](First%20Principles%20%28Simeon%20Trust%29.html)
+[Previous](3%20-%20Structure.html) [Next](5%20-%20Melodic%20Line.html)
 # Context
 
 The image to represent this principle is a rifle scope.
@@ -56,7 +56,7 @@ Consider John 4:7-9. The parentheticals are the attempt of the author to communi
 You need to be able to deal in your sermon with the cultural context in ways that allow the truth to come forward, and to let your audience overcome that hurdle of cultural difference.
 
 ---
-[Previous](3%20-%20Structure.md) [Next](5%20-%20Melodic%20Line.md)
+[Previous](3%20-%20Structure.html) [Next](5%20-%20Melodic%20Line.html)
 # Related
 
-[Amos 2.4-16](First%20Principles%20Worksheets%20%28Simeon%20Trust%29/Amos%202.4-16.md)
+[Amos 2.4-16](First%20Principles%20Worksheets%20%28Simeon%20Trust%29/Amos%202.4-16.html)

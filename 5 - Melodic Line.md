@@ -1,5 +1,5 @@
-[Table of Contents](First%20Principles%20%28Simeon%20Trust%29.md)
-[Previous](4%20-%20Context.md) [Next](6%20-%20Text%20and%20Framework.md)
+[Table of Contents](First%20Principles%20%28Simeon%20Trust%29.html)
+[Previous](4%20-%20Context.html) [Next](6%20-%20Text%20and%20Framework.html)
 # 5 - Melodic Line
 
 <img src="Attachments/b2eea9c8870e9f66052a9d480e4baeb6.png" alt="Screenshot 2025-08-05 at 13.05.25.png" width="300">
@@ -102,7 +102,7 @@ One other method for finding the melodic line in the OT is to figure out how the
 
 In every case, God's glory is what is concerned. And when we read through Exodus, we do indeed find that God's glory (i.e. the glory of his attributes and the glory of his actions) is a prominent note in the melody alongside service and worship.
 
-[Previous](4%20-%20Context.md) [Next](6%20-%20Text%20and%20Framework.md)
+[Previous](4%20-%20Context.html) [Next](6%20-%20Text%20and%20Framework.html)
 # Related
 
-[Nahum 1.2-8](First%20Principles%20Worksheets%20%28Simeon%20Trust%29/Nahum%201.2-8.md) 
+[Nahum 1.2-8](First%20Principles%20Worksheets%20%28Simeon%20Trust%29/Nahum%201.2-8.html)

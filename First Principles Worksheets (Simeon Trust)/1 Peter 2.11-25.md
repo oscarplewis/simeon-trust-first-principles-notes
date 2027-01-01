@@ -136,4 +136,4 @@ Likewise, husbands, live with your wives in an understanding way, showing honor 
 
 # Related
 
-[7 - Connecting to the Gospel](../7%20-%20Connecting%20to%20the%20Gospel.md) 
+[7 - Connecting to the Gospel](../7%20-%20Connecting%20to%20the%20Gospel.html)
