@@ -140,4 +140,11 @@ document.addEventListener("DOMContentLoaded", () => {
     bq.replaceWith(wrapper);
   });
 });
+
+document.addEventListener("click", (e) => {
+  document.querySelectorAll(".nav-dropdown[open]").forEach((menu) => {
+    if (!menu.contains(e.target)) menu.removeAttribute("open");
+  });
+});
+
 </script>
