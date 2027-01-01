@@ -1,5 +1,5 @@
-[Table of Contents](First%20Principles%20%28Simeon%20Trust%29.md)
-[Previous](2%20-%20Pathway%20for%20Preparation.md) [Next](4%20-%20Context.md)
+[Table of Contents](First%20Principles%20%28Simeon%20Trust%29.html)
+[Previous](2%20-%20Pathway%20for%20Preparation.html) [Next](4%20-%20Context.html)
 # Structure
 
 Every human has a skeletal structure. Sometimes we define the person by relation to their skeletal aspects: stout, thick-boned, the one with fingers like clothespins. We appeal to structure to describe the particularity of emphasis that will identify the individual.
@@ -131,6 +131,6 @@ Helm used to think this whole passage was about prayer, but that's not really re
 
 So, you want to be a Bible teacher? Know what kind of literature you're teaching from, use a variety of creative strategies to discern clarity in putting it together, allow that clarity to push you to an emphasis, and then simply get up and put that emphasis before the people.
 
-[Previous](2%20-%20Pathway%20for%20Preparation.md) [Next](4%20-%20Context.md)
+[Previous](2%20-%20Pathway%20for%20Preparation.html) [Next](4%20-%20Context.html)
 # Related
 

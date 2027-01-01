@@ -1,5 +1,5 @@
-[Table of Contents](First%20Principles%20%28Simeon%20Trust%29.md)
-[Previous](1%20-%20Staying%20on%20the%20Line.md) [Next](3%20-%20Structure.md)
+[Table of Contents](First%20Principles%20%28Simeon%20Trust%29.html)
+[Previous](1%20-%20Staying%20on%20the%20Line.html) [Next](3%20-%20Structure.html)
 # 2 - Pathway for Preparation 
 
 
@@ -114,8 +114,8 @@ The longest way round is the safest way home. For anyone today who wants to bett
 
 
 ---
-[Previous](1%20-%20Staying%20on%20the%20Line.md) [Next](3%20-%20Structure.md)
+[Previous](1%20-%20Staying%20on%20the%20Line.html) [Next](3%20-%20Structure.html)
 
 # Related
 
-[Nehemiah 8.1-12](First%20Principles%20Worksheets%20%28Simeon%20Trust%29/Nehemiah%208.1-12.md)
+[Nehemiah 8.1-12](First%20Principles%20Worksheets%20%28Simeon%20Trust%29/Nehemiah%208.1-12.html)

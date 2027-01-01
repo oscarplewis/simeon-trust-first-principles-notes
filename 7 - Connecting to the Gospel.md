@@ -1,5 +1,5 @@
-[Table of Contents](First%20Principles%20%28Simeon%20Trust%29.md)
-[Previous](6%20-%20Text%20and%20Framework.md) [Next](8%20-%20Application.md)
+[Table of Contents](First%20Principles%20%28Simeon%20Trust%29.html)
+[Previous](6%20-%20Text%20and%20Framework.html) [Next](8%20-%20Application.html)
 
 ---
 
@@ -136,8 +136,8 @@ When it comes to the Bible, God has written the name of his Son into the story. 
 
 
 ---
-[Previous](6%20-%20Text%20and%20Framework.md) [Next](8%20-%20Application.md)
+[Previous](6%20-%20Text%20and%20Framework.html) [Next](8%20-%20Application.html)
 
 # Related
 
-[1 Peter 2.11-25](First%20Principles%20Worksheets%20%28Simeon%20Trust%29/1%20Peter%202.11-25.md) 
+[1 Peter 2.11-25](First%20Principles%20Worksheets%20%28Simeon%20Trust%29/1%20Peter%202.11-25.html)

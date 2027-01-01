@@ -1,5 +1,5 @@
-[Table of Contents](First%20Principles%20%28Simeon%20Trust%29.md)
-[Previous](7%20-%20Connecting%20to%20the%20Gospel.md) 
+[Table of Contents](First%20Principles%20%28Simeon%20Trust%29.html)
+[Previous](7%20-%20Connecting%20to%20the%20Gospel.html)
 # 8 - Application
 
 Some preachers think that exegesis and theological reflection are all you need to preach the Bible. But this is false: that is *explaining* the Bible, not *preaching* it. In order to properly preach, you need to do the most time-consuming part: persuasion and application. Communicating the concepts to your audience.
@@ -69,7 +69,7 @@ Of course, you don't have to tell your listeners where you're getting these appl
 
 
 ---
-[Previous](7%20-%20Connecting%20to%20the%20Gospel.md) 
+[Previous](7%20-%20Connecting%20to%20the%20Gospel.html)
 # Related
 
-[Ephesians 6.10-20](First%20Principles%20Worksheets%20%28Simeon%20Trust%29/Ephesians%206.10-20.md) 
+[Ephesians 6.10-20](First%20Principles%20Worksheets%20%28Simeon%20Trust%29/Ephesians%206.10-20.html)
