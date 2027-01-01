@@ -1,4 +1,4 @@
-# Preparation Worksheet
+# Ephesians 6:10-20
 
 %%
 *If you do not understand any of these questions, please visit simeontrust.org/prepare/ to find additional advice. See [Staying on the Line](obsidian://open?vault=Pensees&file=1%20-%20Main%20Notes%2FFirst%20Principles%20(Simeon%20Trust)%2F1%20-%20Staying%20on%20the%20Line) and [Pathway for Preparation](obsidian://open?vault=Pensees&file=1%20-%20Main%20Notes%2FFirst%20Principles%20(Simeon%20Trust)%2F2%20-%20Pathway%20for%20Preparation) for important information on completing this worksheet.*
