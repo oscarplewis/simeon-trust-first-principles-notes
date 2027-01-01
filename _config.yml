@@ -1,0 +1,8 @@
+title: First Principles (Simeon Trust)
+theme: minima
+plugins:
+  - jekyll-optional-front-matter
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: true
